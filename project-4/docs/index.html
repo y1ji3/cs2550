@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<!-- be able to track things like a project board -->
+<!-- idea: anime notes ( watched and to watch ) -->
+
+<header>
+    <title>iris's portfolio</title>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Tai+Heritage+Pro:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400..700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100&icon_names=dark_mode,light_mode" rel="stylesheet" />
+
+    <link rel="stylesheet" href="style.css">
+</header>
+
+
+<body>
+    <div class="content">
+        <div class="header-content">
+            <h1 class="name">Iris Lin</h1>
+            <div class="sub-content">
+                <p>Computer Science<br>Full-Stack Web Development</p>
+                <img src="assets/star-icon.png">
+            </div>
+        </div>
+
+        <nav class="tab-menu">
+            <ul class="tab-list">
+                <li><button type="button" class="menu-button is-active">home</button></li>
+                <li><button type="button" class="menu-button">projects</button></li>
+                <li><button type="button" class="menu-button">media</button></li>
+            </ul>
+            <button type="button" class="theme-button"><img id="theme-icon" src="assets/dark.png">dark</button>
+        </nav>
+
+        <section class="tab-panel is-active">
+            <img id="concert-img" src="assets/IMG_1141.jpg">
+            <h2>home</h2>
+            <p>Computer Science | Full Stack Web Development</p>
+            
+            <p>I'm Iris! I'm a student at Utah Valley University studying computer science with a full-stack web development concentration 
+                and I'm planning to graduate in May of 2027. I'm currently learning Swift and SwiftUI and I'm hoping to learn 
+                React, Tailwind, and more! 
+            </p>
+            <p>Take a look at my <a href=""></a> projects to see what I'm currently working on!</p>
+            
+        </section>
+
+        <section class="tab-panel">
+            <h2>projects</h2>
+            <h3>Enhanced To-Do List App</h3>
+            <p>Swift</p>
+            <p>This mobile task management app has a few advanced features beyond traditional to-do lists, 
+                including custom categorization, priority systems, external calendar integration, and more!</p>
+
+            <h3>Algorithms Solutions Portfolio</h3>
+            <p>C++ | Python</p>
+            <p>This portfolio contains solutions and algorithms I've created from <a href="https://projecteuler.net/">ProjectEuler</a>
+            during my middle school years at an after-school coding school.</p>
+        </section>
+
+         <section class="tab-panel other-section">
+            <h2>media</h2>
+            <h3>my cats</h3>
+            <img class="cat-pics" src="assets/IMG_3161.jpg">
+            <img class="cat-pics" src="assets/IMG_9554.jpg">
+            <br>
+            <h3>small playlist</h3>
+            <iframe
+                width="300"
+                src="https://www.youtube.com/embed/Daw2aifTgNk" 
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                allowfullscreen>
+            </iframe>
+        </section>
+    </div>
+
+    <footer class="footer">
+        <p>iris@lin.net</p>
+        <p>Senior at UVU</p>
+        <a href="https://github.com/y1ji3">GitHub</a>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
